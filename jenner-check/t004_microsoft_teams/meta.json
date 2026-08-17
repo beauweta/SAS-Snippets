@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_microsoft_teams",
+  "source_file": "Microsoft Teams",
+  "source_blob_sha": "64b07fdc691eeb1b7cad79854cb88dbf72c60590",
+  "source_commit": "5cabc8e5a660a9f14cc8e8e98066b7825f78b6c1",
+  "notes": "AdaptiveCard JSON payload built via a TEMP fileref + OPTIONS PARMCARDS + PARMCARDS block, same as the source snippet. The source additionally POSTs this payload to a live, repo-specific Teams incoming-webhook URL via PROC HTTP -- that call is not reachable/reusable outside the original author environment, so this bundle keeps the payload-construction technique and reads the fileref back instead of POSTing it."
+}

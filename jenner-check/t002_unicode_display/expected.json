@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T11:40:00Z",
+  "_captured_run_id": "r_bf0e059fbf84490ca3d51ed6494ddd80",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT $sup_ods defined (2 ranges).",
+    "NOTE: PROC FREQ",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR", "WARNING:"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

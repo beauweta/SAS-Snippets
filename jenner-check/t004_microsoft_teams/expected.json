@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T11:44:00Z",
+  "_captured_run_id": "r_39ecbb1c5b3d48dfbef844bd038dac5f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Fileref JSON assigned to temp file.",
+    "NOTE: PARMCARDS wrote 6 record(s) to fileref JSON.",
+    "NOTE: Read 6 rows from json."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR", "WARNING:"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

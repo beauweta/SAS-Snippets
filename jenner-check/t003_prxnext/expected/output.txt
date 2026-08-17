@@ -1,0 +1,9 @@
+
+  Obs            type       newType
+-----  --------------  ------------
+    1  red_apple123    red_apple123
+    2  blue-berry456   blue
+    3  blue-berry456   berry456
+    4  green#grape789  green
+    5  green#grape789  grape789
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_unicode_display",
+  "source_file": "unicode display.sas",
+  "source_blob_sha": "00e904500eda0fc766bdf4e3aaa29017538fdde3",
+  "source_commit": "5cabc8e5a660a9f14cc8e8e98066b7825f78b6c1",
+  "notes": "Source file is a multi-technique snippet collection (ODS GRAPH/SGPANEL, ODS REPORT/FREQ, SAS/GRAPH legacy, ODS EXCEL/PDF/RTF/HTML) for rendering unicode superscript characters via custom PROC FORMAT value labels. This bundle carries the ODS REPORT + PROC FREQ section verbatim (the ods escapechar superscript idiom on SASHELP.CLASS) -- the section that runs standalone without external paths or device graphics. The SGPANEL/goptions-gplot/multi-destination-ODS sections were left out: they depend on &wdir file paths and legacy graphics devices not meaningful to a hosted single-run engine."
+}

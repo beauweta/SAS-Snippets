@@ -1,0 +1,37 @@
+
+               The FCMP Procedure
+
+  Output Library: WORK.FUNCS.GENERAL
+  User-defined Function: commastr
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: SASHELP.CARS
+Observations:  100
+Variables:     15
+Label:         Automobile specifications
+
+Variables (in alphabetical order):
+
+  #  Variable     Type    Len  Format  Label
+---  -----------  ----  -----  ------  -----------------------------------
+  1  CYLINDERS     Num      8          Number of cylinders
+  2  DRIVETRAIN   Char      8          Drive train type
+  3  ENGINESIZE    Num      8          Engine size (liters)
+  4  HORSEPOWER    Num      8          Maximum horsepower
+  5  INVOICE       Num      8          Invoice price
+  6  LENGTH        Num      8          Length in inches
+  7  MAKE         Char      9          Manufacturer
+  8  MODEL        Char     11          Model name
+  9  MPG_CITY      Num      8          City miles per gallon
+ 10  MPG_HIGHWAY   Num      8          Highway miles per gallon
+ 11  MSRP          Num      8          Manufacturer suggested retail price
+ 12  ORIGIN       Char      8          Region of origin
+ 13  TYPE         Char      8          Vehicle type
+ 14  WEIGHT        Num      8          Weight in pounds
+ 15  WHEELBASE     Num      8          Wheelbase in inches
+
+-------------------------------------------------------------------------------
+

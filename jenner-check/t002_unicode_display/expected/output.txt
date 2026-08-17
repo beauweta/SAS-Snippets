@@ -1,0 +1,7 @@
+                                                   The FREQ Procedure
+
+                                                   Cumulative    Cumulative
+Gender                   Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------------
+TRT A 5x10^{super 10}            9     47.37            9        47.37
+TRT B 1x10^{super 11}           10     52.63           19       100.00

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_prxnext",
+  "source_file": "prxnext.sas",
+  "source_blob_sha": "5545ce8aac106a5325f0eab97db92ba8ea22ed7d",
+  "source_commit": "5cabc8e5a660a9f14cc8e8e98066b7825f78b6c1",
+  "notes": "call prxnext() word-tokenization idiom (compile regex once via prxParse, walk match positions with prxnext in a DO WHILE) applied to a mock 3-row WORK.HAVE character column TYPE, since the original snippet assumes a pre-existing HAVE dataset. Script logic (including its own RENAME newType=type collision with the still-kept TYPE variable) is unchanged from source -- verified against SAS 9.4 docs that the resulting non-fatal WARNING + both columns retained is correct, standard DATA step RENAME semantics, not a substitution artifact."
+}
