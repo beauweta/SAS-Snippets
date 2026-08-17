@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T11:38:00Z",
+  "_captured_run_id": "r_406165ab7df44650b51cecd359ac1c56",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Function commastr stored to WORK.FUNCS.GENERAL.",
+    "NOTE: FORMAT $commastr defined (1 ranges).",
+    "NOTE: PROC CONTENTS data=SASHELP.CARS",
+    "NOTE: PROC CONTENTS completed: 100 observations, 15 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": ["Template 'BASE.CONTENTS.ATTRIBUTES' not found; EDIT ignored.", "Template 'BASE.CONTENTS.ENGINEHOST' not found; EDIT ignored."]}
+}

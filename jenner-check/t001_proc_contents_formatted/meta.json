@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_proc_contents_formatted",
+  "source_file": "proc contents formatted.sas",
+  "source_blob_sha": "42d271a3d70a8d8ab1f6560969c5e8ea663ae5c2",
+  "source_commit": "5cabc8e5a660a9f14cc8e8e98066b7825f78b6c1",
+  "notes": "Custom FCMP function commastr() (comma-group formatting) registered as a PROC FORMAT picture-style function, applied via PROC TEMPLATE edits to the built-in PROC CONTENTS ATTRIBUTES/ENGINEHOST templates, then PROC CONTENTS run against SASHELP.CARS. Shipped byte-identical to source (fully self-contained, no substitution needed). The PROC TEMPLATE edits target internal BASE templates Jenner does not ship, so those two lines warn and are skipped (exit_code=1) while PROC CONTENTS itself still completes correctly."
+}

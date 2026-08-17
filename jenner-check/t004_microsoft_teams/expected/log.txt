@@ -1,0 +1,18 @@
+NOTE: Option OBS changed to 100.
+NOTE: Fileref JSON assigned to temp file.
+NOTE: Option PARMCARDS changed to JSON.
+NOTE: PARMCARDS wrote 6 record(s) to fileref JSON.
+NOTE: DATA _null_
+
+NOTE: Reading from fileref json (work/4e1c6270-a83f-4f7d-8a04-1d9cb70af6bf/jenner_temp_JSON_2cb1b8b0c4774d61afb51ee904f313cb.tmp)
+{"$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.0",
+  "summary": "Test message from SAS",
+  "text": "This is a test. This message was sent from WNZL's SAS server."
+}
+
+NOTE: Read 6 rows from json.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
